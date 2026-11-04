@@ -4,6 +4,39 @@ Rankwright is a local-first SEO content workspace. You give it a brief, and it w
 
 There is no account, no database and no build step. The whole app is a single HTML file, plus a tiny zero-dependency Node.js server that relays AI calls for providers that block direct browser requests.
 
+## Download and run on your computer
+
+Rankwright is not hosted online. You download it once and run it on your own computer, and you add your own AI API keys.
+
+### 1. Download (one click)
+
+**[⬇ Download Rankwright.zip](https://github.com/procoder-manik/Rankwright/raw/main/Rankwright.zip)**
+
+### 2. Unzip
+
+Right-click the downloaded file and choose **Extract All** (Windows) or double-click it (Mac). You get a `Rankwright` folder. Keep all its files together.
+
+### 3. Install Node.js (one time)
+
+Download the **LTS** version from <https://nodejs.org> and install it.
+
+### 4. Start the app
+
+- **Windows:** open the `Rankwright` folder and double-click `start-windows.bat`. If Windows warns you, click **More info** then **Run anyway**, and allow Node.js through the firewall.
+- **Mac:** right-click `start-mac.command`, choose **Open**, then **Open** (first time only).
+
+Your browser opens at <http://localhost:8787>. Keep the black server window open while you work. To stop, close that window or press `Ctrl+C`.
+
+### 5. Add your API keys
+
+1. Open **AI models & keys** in the app.
+2. Paste the API key for each AI provider you want to use. Get keys from the provider's website (for example Anthropic, OpenAI or Google AI Studio).
+3. Click **Test all that are on**.
+
+Your keys stay in your own browser and are only sent to the AI provider you choose. You pay your provider directly for what you use.
+
+---
+
 ## Features
 
 Each step has its own view in the sidebar:
@@ -116,6 +149,7 @@ rankwright-server.js         Local server and AI relay (Node.js, no dependencies
 start-windows.bat            Windows launcher
 start-mac.command            macOS launcher
 README.md                    This file
+Rankwright.zip               Ready-to-download package
 README.txt                   Plain-text quick start
 ```
 
